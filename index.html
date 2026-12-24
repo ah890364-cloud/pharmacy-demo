@@ -57,6 +57,16 @@ h2{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(22px,3.4v
 .hdr .tel{display:inline-flex;align-items:center;gap:7px;font-size:13.5px;color:var(--brand-d);font-weight:600;direction:ltr}
 @media(max-width:420px){ .hdr .tel span{display:none} }
 
+/* شريط أصفر بنص أسود تحت الهيدر */
+.hotbar{background:var(--yellow);border-bottom:1px solid rgba(0,0,0,.14)}
+.hotbar-in{display:flex;align-items:center;justify-content:center;gap:7px 20px;flex-wrap:wrap;
+  padding-block:9px;font-size:12.5px;font-weight:600;color:#000;line-height:1.5}
+.hb-item,.hb-tel{display:inline-flex;align-items:center;gap:6px;white-space:nowrap}
+.hb-item svg,.hb-tel svg{width:15px;height:15px;flex:none}
+.hb-tel{color:#000;border-bottom:1px solid transparent;transition:border-color .2s}
+.hb-tel:hover{border-color:#000}
+.hb-tel b{font-weight:700}
+
 /* hero */
 .hero{padding-block:clamp(28px,5vw,56px) clamp(20px,3vw,32px)}
 .hero h1{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(28px,5.6vw,52px);
@@ -169,6 +179,19 @@ form.consult{background:var(--card);border:1px solid var(--line);border-radius:1
     </a>
   </div>
 </header>
+
+<div class="hotbar">
+  <div class="wrap hotbar-in">
+    <span class="hb-item">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M3.5 7.5h9.5v9H3.5zM13 10.5h4l3 3v3h-7z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><circle cx="7" cy="18" r="1.7" stroke="currentColor" stroke-width="1.7"/><circle cx="16.5" cy="18" r="1.7" stroke="currentColor" stroke-width="1.7"/></svg>
+      توصيل للمنزل — ٢٤ ساعة
+    </span>
+    <a class="hb-tel" href="tel:16200">
+      <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6.6 3.5h2.2l1.5 3.7-1.8 1.3a11 11 0 0 0 5 5l1.3-1.8 3.7 1.5v2.2a2 2 0 0 1-2.2 2A16 16 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2Z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg>
+      الخط الساخن <b dir="ltr">١٦٢٠٠</b>
+    </a>
+  </div>
+</div>
 
 <main>
 <section class="hero wrap">
