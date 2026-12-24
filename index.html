@@ -17,10 +17,10 @@
   --ink:#FFFFFF;
   --text:#E6E6E6;
   --muted:#A6A6A6;
-  --brand:#E35225;
-  --brand-l:#FF7A4D;
-  --brand-d:#FF8A66;
-  --brand-tint:rgba(227,82,37,.14);
+  --brand:#FAD703;
+  --brand-l:#FAD703;
+  --brand-d:#FFE066;
+  --brand-tint:rgba(250,215,3,.12);
   --yellow:#FAD703;
   --yellow-d:#F4B609;
   --yellow-tint:rgba(250,215,3,.12);
@@ -50,7 +50,7 @@ h2{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(22px,3.4v
   -webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line-2)}
 .hdr .in{display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:92px;padding-block:10px}
 .logo{display:flex;align-items:center;gap:10px;min-width:0}
-.logo-img{height:62px;width:auto;display:block;box-sizing:content-box;padding:6px 8px;background:#fff;border-radius:10px;box-shadow:0 4px 16px rgba(0,0,0,.55)}
+.logo-img{height:62px;width:auto;display:block;box-sizing:content-box;padding:0;background:transparent;border-radius:0;box-shadow:none}
 @media(min-width:640px){.hdr .in{min-height:104px}
 .logo-img{height:72px}}
 .demo-tag{font-size:11px;font-weight:600;color:#000;background:var(--yellow);border:1px solid var(--yellow-d);
@@ -71,7 +71,7 @@ h2{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(22px,3.4v
 /* hero */
 .hero{padding-block:clamp(28px,5vw,56px) clamp(20px,3vw,32px)}
 .hero::before{content:'';position:absolute;top:-40px;left:0;right:0;height:min(520px,80%);
-  background:radial-gradient(closest-side,rgba(227,82,37,.20),rgba(227,82,37,0) 72%);
+  background:radial-gradient(closest-side,rgba(250,215,3,.10),rgba(250,215,3,0) 72%);
   pointer-events:none;z-index:0;filter:blur(6px)}
 .hero h1{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(28px,5.6vw,52px);
   line-height:1.18;letter-spacing:-.02em;margin-block:10px 12px;max-width:16ch}
@@ -81,7 +81,7 @@ h2{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(22px,3.4v
 .search svg{position:absolute;inset-inline-start:16px;top:50%;transform:translateY(-50%);width:19px;height:19px;color:var(--muted)}
 .search input{width:100%;height:54px;border-radius:var(--radius);border:1px solid var(--line);background:#0E0E0E;
   padding-inline:46px 44px;font-size:16px;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
-.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(227,82,37,.3)}
+.search input:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(250,215,3,.26)}
 .search input::placeholder{color:#8C8C8C}
 .search .clear{position:absolute;inset-inline-end:10px;top:50%;transform:translateY(-50%);width:32px;height:32px;
   border:0;background:transparent;color:var(--muted);cursor:pointer;display:none;place-items:center;border-radius:8px}
@@ -106,20 +106,20 @@ h2{font-family:'Alexandria',sans-serif;font-weight:600;font-size:clamp(22px,3.4v
 .card .names{display:flex;flex-direction:column;gap:1px;min-width:0}
 .card .chain{font-size:11px;font-weight:500;color:#9A9A9A;line-height:1.6;letter-spacing:.01em}
 .card .nm{font-family:'Alexandria',sans-serif;font-weight:600;font-size:17px;line-height:1.35}
-.card .ar{font-size:12.5px;color:#FF9C7A;background:var(--brand-tint);border:1px solid rgba(227,82,37,.3);border-radius:999px;padding:4px 10px;white-space:nowrap;font-weight:600}
+.card .ar{font-size:12.5px;color:var(--yellow);background:var(--brand-tint);border:1px solid rgba(250,215,3,.38);border-radius:999px;padding:4px 10px;white-space:nowrap;font-weight:600}
 .card .addr{font-size:14px;color:var(--muted);line-height:1.7;display:flex;gap:8px;align-items:flex-start}
 .card .addr svg{width:16px;height:16px;flex:none;margin-top:4px;color:#7E7E7E}
 .card .meta{display:flex;align-items:center;gap:8px;font-size:13.5px;flex-wrap:wrap}
 .badge{display:inline-flex;align-items:center;gap:6px;font-size:12.5px;font-weight:500;padding:4px 9px;border-radius:8px}
 .badge.open24{background:var(--yellow);color:#000}
 .badge.hours{background:rgba(255,255,255,.08);color:#D2D2D2}
-.badge.del{background:var(--brand-tint);color:#FF9C7A}
+.badge.del{background:var(--brand-tint);color:var(--yellow)}
 .badge svg{width:13px;height:13px}
 .card .wa{display:flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;
-  background:var(--brand);color:#000;border-radius:10px;padding:11px 14px;font-size:14px;font-weight:600;
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 8px 20px rgba(227,82,37,.25);
-  transition:background .2s var(--ease)}
-.card .wa:hover{background:#F06A3F}
+  background:#000;color:var(--yellow);border:1.5px solid var(--yellow);border-radius:10px;padding:10px 13px;font-size:14px;font-weight:700;
+  box-shadow:0 0 0 0 rgba(250,215,3,0);
+  transition:background .2s var(--ease),box-shadow .2s var(--ease)}
+.card .wa:hover{background:rgba(250,215,3,.12);box-shadow:0 0 0 3px rgba(250,215,3,.14)}
 .card .wa svg{width:17px;height:17px}
 .card .ctel{display:inline-flex;align-items:center;gap:7px;font-size:13px;color:#C4C4C4;
   border-bottom:1px dotted transparent;transition:color .2s,border-color .2s;align-self:flex-start}
@@ -148,16 +148,17 @@ form.consult{background:linear-gradient(180deg,#1A1A1A 0%,#0B0B0B 100%);border:1
 .field input,.field select,.field textarea{width:100%;border:1px solid var(--line);border-radius:10px;background:#0E0E0E;
   padding:12px 13px;font-family:inherit;font-size:15px;color:var(--ink);outline:none;transition:border-color .2s,box-shadow .2s}
 .field textarea{min-height:96px;resize:vertical}
-.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(227,82,37,.16)}
-.field .err{display:none;font-size:12px;color:#FF6B5A}
-.field.bad input,.field.bad select{border-color:#E35225;background:rgba(227,82,37,.09)}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--brand);box-shadow:0 0 0 3px rgba(250,215,3,.14)}
+.field .err{display:none;font-size:12px;color:#FF8A7A}
+.field.bad input,.field.bad select{border-color:#F2554D;background:rgba(242,85,77,.10)}
 .field.bad .err{display:block}
 .row2{display:grid;gap:12px}
 @media(min-width:520px){.row2{grid-template-columns:1fr 1fr}}
 .btn-wa{display:flex;align-items:center;justify-content:center;gap:9px;border:0;border-radius:11px;cursor:pointer;
-  background:var(--brand);color:#000;padding:14px;font-size:15px;font-weight:600;transition:background .2s var(--ease);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.28),0 10px 24px rgba(227,82,37,.22)}
-.btn-wa:hover{background:#F06A3F}
+  background:#000;color:var(--yellow);padding:13px;font-size:15px;font-weight:700;border:1.5px solid var(--yellow);
+  transition:background .2s var(--ease),box-shadow .2s var(--ease);
+  box-shadow:0 0 0 0 rgba(250,215,3,0)}
+.btn-wa:hover{background:rgba(250,215,3,.12);box-shadow:0 0 0 3px rgba(250,215,3,.14)}
 .btn-wa svg{width:18px;height:18px}
 .form-note{font-size:12px;color:var(--muted);line-height:1.7}
 .done{display:none;background:var(--yellow-tint);border:1px solid rgba(250,215,3,.45);color:#FAD703;border-radius:10px;padding:12px 14px;font-size:14px}
@@ -174,9 +175,9 @@ form.consult{background:linear-gradient(180deg,#1A1A1A 0%,#0B0B0B 100%);border:1
 html{background:#000}
 .bg-gloss{position:fixed;inset:0;z-index:0;pointer-events:none;
   background:
-    radial-gradient(900px 520px at 84% -10%, rgba(227,82,37,.20), transparent 62%),
+    radial-gradient(900px 520px at 84% -10%, rgba(250,215,3,.11), transparent 62%),
     radial-gradient(720px 460px at 6% 6%, rgba(250,215,3,.07), transparent 66%),
-    radial-gradient(1000px 640px at 46% 112%, rgba(227,82,37,.13), transparent 62%),
+    radial-gradient(1000px 640px at 46% 112%, rgba(250,215,3,.09), transparent 62%),
     linear-gradient(118deg, rgba(255,255,255,.055) 0%, rgba(255,255,255,0) 26%, rgba(255,255,255,0) 58%, rgba(255,255,255,.04) 76%, rgba(255,255,255,0) 100%);}
 main,.hotbar,.ftr{position:relative;z-index:1}
 
@@ -216,7 +217,7 @@ main,.hotbar,.ftr{position:relative;z-index:1}
 <header class="hdr">
   <div class="wrap in">
     <div class="logo">
-      <img class="logo-img" src="logo.png" width="429" height="340" alt="صيدليات د. وائل حافظ">
+      <img class="logo-img" src="logo-light.png" width="429" height="340" alt="صيدليات د. وائل حافظ">
       <span class="demo-tag">نموذج توضيحي</span>
     </div>
     <a class="tel" href="tel:16200">
